@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+*.sqlite3
+
+# Virtual envs
+.venv/
+venv/
+
+# Models & cache
+models/
+voice_samples/
+
+# Logs
+*.log
+
+# Environment variables
+.env

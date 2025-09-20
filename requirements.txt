@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+torch
+numpy
+soundfile
+librosa
+pydub
+transformers
+coqui-tts
+noisereduce
+scipy
